@@ -1,0 +1,11 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python e dos notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credenciais (nunca versionar)
+.env
+*.json
